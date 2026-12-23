@@ -1,1 +1,8 @@
 /resume.pdf
+/node_modules/
+/dist/
+/.local-tools/
+/Portfolio-preview.html
+/.vercel/
+/.env*
+*.log

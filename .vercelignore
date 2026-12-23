@@ -1,0 +1,6 @@
+resume.pdf
+.local-tools
+Portfolio-preview.html
+node_modules
+dist
+.env*
