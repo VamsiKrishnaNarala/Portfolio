@@ -1,0 +1,25 @@
+:root{--bg:#fff;--ink:#1a1f2b;--mute:#5b6475;--line:#e3e6eb;--acc:#1d4e89}
+@media(prefers-color-scheme:dark){:root{--bg:#121417;--ink:#e6e8ec;--mute:#9aa2b0;--line:#2a2f37;--acc:#8ab4e8}}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc);text-underline-offset:3px}ul{list-style:none}
+.page{max-width:1020px;margin:auto;padding:0 24px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:72px}
+aside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:56px 0 32px}
+.photo{position:relative;width:132px;height:132px;border-radius:50%;overflow:hidden;border:1px solid var(--line);display:grid;place-items:center;margin-bottom:20px;color:var(--mute);font-size:1.6rem}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1,h3{font-family:Georgia,"Times New Roman",serif}h1{font-size:1.6rem;line-height:1.25;margin-bottom:8px}
+.title{font-weight:600;font-size:.95rem}.place{color:var(--mute);font-size:.9rem}
+nav{display:flex;flex-direction:column;margin:28px 0;padding:16px 0;border-block:1px solid var(--line)}
+nav a{color:var(--mute);text-decoration:none}nav a:hover{color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.93rem}
+main{padding-top:56px}section{padding-bottom:56px}
+h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+h3{font-size:1.1rem;line-height:1.45}section>p+p{margin-top:14px}
+.job{padding-bottom:28px}.when,.meta,.stack{color:var(--mute);font-size:.9rem}h3 span{font-weight:400;color:var(--mute)}
+.job ul{list-style:disc;padding-left:18px;margin-top:8px}
+.item{margin-bottom:28px}.stack{margin-top:4px}
+#repos li{padding:8px 0;border-bottom:1px solid var(--line)}#repos span{color:var(--mute);font-size:.9rem;margin-left:12px}
+dl div{display:grid;grid-template-columns:170px 1fr;gap:16px;margin-bottom:14px}dt{font-weight:600;font-size:.93rem}
+.extra{color:var(--mute)}footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);font-size:.88rem}
+@media(max-width:760px){.page{display:block}aside{position:static;max-height:none;padding:32px 0 24px}nav{display:none}.links{margin-top:18px}main{padding-top:8px}dl div{display:block}}
+.timeline{list-style:none}
